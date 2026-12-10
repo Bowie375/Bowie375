@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Xiao Bowen(肖博文)，fourth year undergraduate student in Peking University
+I am Xiao Bowen(肖博文)，first year graduate student in Peking University, supervised by [He Wang](https://hughw19.github.io/).
 
 - 🔭 I’m currently working on Tactile Representation Learning and Application in Embodied AI.
 
